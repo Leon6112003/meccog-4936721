@@ -17,7 +17,7 @@ A person and an agent. An AI agent (Claude Code) searched for papers, read the a
 
 ## 3. How papers were found
 
-Started from the hypothesis's own topic (endosomal pH, the Na+/H+ exchanger NHE6, ApoE4 vs ApoE3), searched PubMed and Europe PMC for combinations of "ApoE4", "endosome", "pH", "acidification" and "NHE6", and followed citations between the NHE6/ApoE4 papers (Prasad & Rao 2018 → Xian et al. 2018 → Pohlkamp et al. 2021). A recent human iPSC study (2025) was added for a human-cell phenotype. The exact query log was not kept, which is a weakness of this submission.
+Started from the hypothesis's own topic (endosomal pH, the Na+/H+ exchanger NHE6, ApoE4 vs ApoE3), searched for papers combining "ApoE4" with "endosome", "pH", "acidification" and "NHE6". The four kept papers are PNAS 2018 (PMID 29946028), eLife 2018 (PMID 30375977), eLife 2021 (PMID 34617884) and Stem Cell Reports 2025 (PMID 40845853). The exact query log was not kept, so searches that returned nothing useful are not recorded; this is a weakness of this submission.
 
 ## 4. How full text was obtained
 
